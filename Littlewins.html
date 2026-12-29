@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Little wins</title>
+<meta name="claude:search" content="A private celebration journal shaped like a birthday cake. Add a candle for each win of 2026, decorate the cake, keep a scrapbook, write letters to yourself and see a year recap. Pastel pink, vintage, hand-drawn style.">
+<link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f9dadd;--paper:#fff3e4;--ink:#7a3b45;--red:#f1a09c;--butter:#fbdd9a;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font:20px/1.3 Gaegu,"Comic Sans MS",cursive;text-align:center}
+main{max-width:460px;margin:auto;padding:14px}
+h1{font-size:2.2rem;line-height:1;margin:6px 0}
+button,input,textarea,select{font:inherit;color:var(--ink);border:2px solid var(--ink);border-radius:14px 9px 16px 8px/9px 15px 8px 14px;background:var(--paper);padding:6px 12px;max-width:100%}
+button{cursor:pointer;font-weight:700}
+:focus-visible{outline:3px dashed var(--ink);outline-offset:3px}
+input:not([type=checkbox]):not([type=color]),textarea,select{width:100%;margin:5px 0}
+input[type=checkbox]{width:auto}
+nav,.row{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin:8px 0}
+nav button{font-size:1rem;padding:3px 9px}
+[aria-pressed=true]{background:var(--butter)}
+.box,dialog{background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:10px;margin:10px 0;overflow-wrap:anywhere}
+dialog{width:min(94vw,400px);margin:auto}
+dialog::backdrop{background:#3b142299}
+.bar{display:flex;justify-content:space-between;align-items:center;background:var(--red);border:2.5px solid var(--ink);border-radius:8px;padding:2px 8px;font-weight:700}
+svg{width:100%;height:auto;overflow:visible}
+img{max-width:100%;border-radius:8px}
+canvas.pad{border:2.5px dashed var(--ink);border-radius:10px;touch-action:none;width:90px;height:180px}
+.flame{animation:f .9s infinite alternate;transform-box:fill-box;transform-origin:bottom}
+.out .flame{display:none}
+.new{animation:pop .9s}
+@keyframes f{to{transform:scale(.85,1.15)}}
+@keyframes pop{from{opacity:0;translate:0 -50px}}
+i.c{position:fixed;top:-12px;width:9px;height:14px;pointer-events:none;animation:fall 2.8s forwards;z-index:9}
+@keyframes fall{to{translate:0 105vh;rotate:720deg}}
+@media(prefers-reduced-motion:reduce){.flame,.new,i.c{animation:none}i.c{display:none}}
+body.b0{background:linear-gradient(#fffaeab3,#fffaeab3),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27200%27%3E%3Crect%20x%3D%2720%27%20y%3D%2730%27%20width%3D%2718%27%20height%3D%276%27%20rx%3D%273%27%20fill%3D%27%2397b9f5%27%20transform%3D%27rotate%2825%2029%2033%29%27/%3E%3Crect%20x%3D%27105%27%20y%3D%2715%27%20width%3D%2718%27%20height%3D%276%27%20rx%3D%273%27%20fill%3D%27%2362bca5%27%20transform%3D%27rotate%28-40%20114%2018%29%27/%3E%3Crect%20x%3D%27170%27%20y%3D%2755%27%20width%3D%2718%27%20height%3D%276%27%20rx%3D%273%27%20fill%3D%27%23ee9ab5%27%20transform%3D%27rotate%2815%20179%2058%29%27/%3E%3Crect%20x%3D%2755%27%20y%3D%2795%27%20width%3D%2718%27%20height%3D%276%27%20rx%3D%273%27%20fill%3D%27%23f5d45c%27%20transform%3D%27rotate%28-70%2064%2098%29%27/%3E%3Crect%20x%3D%27135%27%20y%3D%27110%27%20width%3D%2718%27%20height%3D%276%27%20rx%3D%273%27%20fill%3D%27%23e97362%27%20transform%3D%27rotate%28-10%20144%20113%29%27/%3E%3Crect%20x%3D%2710%27%20y%3D%27160%27%20width%3D%2718%27%20height%3D%276%27%20rx%3D%273%27%20fill%3D%27%2362bca5%27%20transform%3D%27rotate%2815%2019%20163%29%27/%3E%3Crect%20x%3D%2790%27%20y%3D%27175%27%20width%3D%2718%27%20height%3D%276%27%20rx%3D%273%27%20fill%3D%27%23ee9ab5%27%20transform%3D%27rotate%28-25%2099%20178%29%27/%3E%3Crect%20x%3D%27165%27%20y%3D%27150%27%20width%3D%2718%27%20height%3D%276%27%20rx%3D%273%27%20fill%3D%27%2397b9f5%27%20transform%3D%27rotate%2855%20174%20153%29%27/%3E%3C/svg%3E") #fffaea}body.b1{background:linear-gradient(#fbf5e6b3,#fbf5e6b3),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27160%27%20height%3D%27150%27%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%2715%27%20r%3D%275%27%20fill%3D%27%23edb4d4%27/%3E%3Ccircle%20cx%3D%2775%27%20cy%3D%2735%27%20r%3D%275%27%20fill%3D%27%230b7077%27/%3E%3Ccircle%20cx%3D%27130%27%20cy%3D%2720%27%20r%3D%275%27%20fill%3D%27%23a93f31%27/%3E%3Ccircle%20cx%3D%2745%27%20cy%3D%2770%27%20r%3D%275%27%20fill%3D%27%23fdc963%27/%3E%3Ccircle%20cx%3D%27110%27%20cy%3D%2785%27%20r%3D%275%27%20fill%3D%27%2387badc%27/%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27120%27%20r%3D%275%27%20fill%3D%27%23e88465%27/%3E%3Ccircle%20cx%3D%2785%27%20cy%3D%27135%27%20r%3D%275%27%20fill%3D%27%23afb338%27/%3E%3Ccircle%20cx%3D%27140%27%20cy%3D%27115%27%20r%3D%275%27%20fill%3D%27%23ad5da0%27/%3E%3C/svg%3E") #fbf5e6}body.b2{background:linear-gradient(#fffdf0b3,#fffdf0b3),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27180%27%20height%3D%27200%27%3E%3Cpath%20d%3D%27M10%200q4%2050%200%20100t0%20100%27%20fill%3D%27none%27%20stroke%3D%27%23b4c06a%27%20stroke-width%3D%275%27/%3E%3Cpath%20d%3D%27M40%200q4%2050%200%20100t0%20100%27%20fill%3D%27none%27%20stroke%3D%27%23c5d3f0%27%20stroke-width%3D%275%27/%3E%3Cpath%20d%3D%27M70%200q4%2050%200%20100t0%20100%27%20fill%3D%27none%27%20stroke%3D%27%23f8df45%27%20stroke-width%3D%275%27/%3E%3Cpath%20d%3D%27M100%200q4%2050%200%20100t0%20100%27%20fill%3D%27none%27%20stroke%3D%27%23b9e0d6%27%20stroke-width%3D%275%27/%3E%3Cpath%20d%3D%27M130%200q4%2050%200%20100t0%20100%27%20fill%3D%27none%27%20stroke%3D%27%23ea7b78%27%20stroke-width%3D%275%27/%3E%3Cpath%20d%3D%27M160%200q4%2050%200%20100t0%20100%27%20fill%3D%27none%27%20stroke%3D%27%23f8cbc8%27%20stroke-width%3D%275%27/%3E%3C/svg%3E") #fffdf0}h1,.box,#view>p,main>p{background:#fffdf6;border-radius:14px;padding:6px 10px}.cal{background:#f4cfc7;border-radius:14px;padding:8px;margin:6px 0;color:#c92f55}.cal h2{font:30px 'Cherry Bomb One',Gaegu,cursive;color:#d1343c;margin:0}.cal .top{display:flex;justify-content:space-between;align-items:center}.cal .top button{background:none;border:0}.grid{display:grid;grid-template-columns:repeat(7,1fr);border:solid #3f5691;border-width:2.5px 0 0 2.5px;border-radius:8px;overflow:hidden}.grid>*{border:solid #3f5691;border-width:0 2.5px 2.5px 0;min-height:34px;padding:0;font-size:1rem}.grid b{background:#f6dcb8;font-size:.8rem;line-height:34px}.grid button{border-radius:0;background:#f4cfc7;color:#c92f55}.grid button[aria-pressed=true]{background:#d1343c;color:#fff}
+h1{font-family:'Cherry Bomb One',Gaegu,cursive;font-weight:400;color:#c4495c}
+nav button,.row button:not([data-c]){border-radius:30px;border-width:1.5px}
+.box{position:relative;border:0;border-radius:4px;box-shadow:0 3px 10px #7a3b4533;margin:18px 0;padding:14px 10px}
+.box::before,#view>svg+.row::before{content:'';position:absolute;top:-9px;left:50%;width:70px;height:18px;margin-left:-35px;background:#f4a9b4;rotate:-4deg}
+.box:nth-of-type(even){rotate:1.2deg}.box:nth-of-type(odd){rotate:-1.2deg}
+.box:nth-of-type(3n)::before{background:#b9e0d6;rotate:5deg}
+#view>svg{display:block;background:#fff;padding:14px 14px 34px;border-radius:4px;box-shadow:0 6px 18px #7a3b4533;rotate:-1deg;margin:14px 0}
+#view>svg+.row{position:relative}#view>svg+.row::before{display:none}
+.pins{columns:2;column-gap:12px}.pins .box{break-inside:avoid;display:inline-block;width:100%;margin:12px 0 4px}
+.pins img{border-radius:2px}
+
+input[type=file]{padding:8px;background:#fff0f5;border:2.5px dashed #e58aa8;font-size:1rem}
+input[type=file]::file-selector-button{font:700 1rem Gaegu,"Comic Sans MS",cursive;color:#7a3b45;background:#f9b9cd;border:2px solid #7a3b45;border-radius:30px;padding:5px 14px;margin-right:10px;box-shadow:2px 3px 0 #e58aa8;cursor:pointer}
+input[type=file]::file-selector-button:hover{background:#f59ab8}
+input[type=file]::file-selector-button:active{translate:2px 3px;box-shadow:none}
+</style></head><body>
+<main><nav id="nav"></nav><div id="view"></div></main>
+<dialog id="dlg"><div class="bar"><span id="head"></span><button id="x" aria-label="Close">×</button></div><div id="body"></div></dialog>
+<script>
+const $=id=>document.getElementById(id),KEY='wins-cake-2026';
+let S={wins:[]};try{S=JSON.parse(localStorage.getItem(KEY))||S}catch(e){}
+S=Object.assign({color:0,flav:0,size:1,topper:'I made it through 2026!',tops:[],letters:{},wishes:[]},S);
+if(S.topper==='hello, 2027!')S.topper='I made it through 2026!';
+if(!S.look){S.tops=[];S.look=2}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));return true}catch(e){open2('not saved','<p>This browser is full or blocking storage. Try a candle without a photo.</p>');return false}};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const pick=a=>a[Math.random()*a.length|0];
+const K=['#3d7cc4','#ee94a0','#718f4f','#efb52f','#3aaea9','#a47cc4'],F=[['vanilla','#fdf0d2'],['chocolate','#9a6248'],['strawberry','#f9c4c6'],['red velvet','#b8404c']],I=['#f6b4bb','#fbe0a0','#c9e3bd','#c8d8f4','#dcc8f0','#fff6ec'];
+const CATS=['🎓 Academic','💼 Career','💗 Personal','🌱 Growth','✈️ Experiences','🎨 Creative','🫂 Relationships','🏆 Milestones','🥹 Little wins'],TINY=CATS[8];
+const MSG=['LOOK AT YOU GO!','Another reason to be proud.','You did that!','Little wins are still wins.','One more candle, one more story.','The universe owes you a cupcake.','Remember when you thought you couldn’t?'];
+const nm=c=>String(c).replace(/^\S+\s/,'');
+const P={Academic:'M2 9l10-5 10 5-10 5zM6 11v5q6 4 12 0v-5',Career:'M3 8h18v12H3zM9 8V4h6v4M3 13h18',Personal:'M12 20C-4 10 6-1 12 7c6-8 16 3 0 13',Growth:'M12 21V11M12 12Q4 13 4 5q8 0 8 7q0-7 8-7q0 8-8 7',Experiences:'M3 11l18-8-7 18-3-7z',Creative:'M4 20l1-5L16 4l4 4L9 19zM14 6l4 4',Relationships:'M9 11a3 3 0 100-6 3 3 0 000 6M17 11a2.5 2.5 0 100-5M3 20q0-7 6-7t6 7M17 14q4 0 4 6',Milestones:'M7 4h10v5a5 5 0 01-10 0zM7 6H3q0 5 5 5M17 6h4q0 5-5 5M12 14v5M8 20h8','Little wins':'M7 7l5 4 5-4q3 11-5 11T7 7M12 18v4',bow:'M12 11C2 3 2 19 12 11C22 3 22 19 12 11l-4 9M12 11l4 9',star:'M12 3l3 6 6 1-4 5 1 6-6-3-6 3 1-6-4-5 6-1z',gift:'M4 10h16v11H4zM3 7h18v3H3zM12 7v14M12 7Q5 0 8 7M12 7q7-7 4 0',cherry:'M7 21a3.5 3.5 0 100-7 3.5 3.5 0 000 7M17 19a3.5 3.5 0 100-7 3.5 3.5 0 000 7M7 14Q9 6 18 3q-2 4-1 9'};
+const ico=n=>`<svg aria-hidden="true" viewBox="0 0 24 24" style="width:1.1em;height:1.1em;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round"><path d="${P[n]||P['Little wins']}"/></svg>`;
+const open2=(h,html)=>{$('head').textContent=h;$('body').innerHTML=html;if(!$('dlg').open)$('dlg').showModal()};
+const shown=()=>S.wins.filter(w=>!w.secret);
+const flame=(x,y)=>`<path class="flame" d="M${x} ${y}c-10-6-3-14 0-22c3 8 10 16 0 22z" fill="#ffb52e" stroke="#c9641c" stroke-width="1.5"/>`;
+function candle(w,x,y,cls=''){
+ let s=w.img?`<image href="${esc(w.img)}" x="${x-16}" y="${y-62}" width="32" height="64"/>`:`<rect x="${x-6}" y="${y-56}" width="12" height="58" rx="3" fill="${K[w.c%6]}"/><path d="M${x-6} ${y-40}l12-10M${x-6} ${y-23}l12-10M${x-6} ${y-6}l12-10" stroke="#fff6e0" stroke-width="5"/>`;
+ return `<g class="${cls}">${s}${flame(x,y-59)}</g>`
+}
+let fresh=null,out=false;
+function cake(){
+ const l=shown(),n=l.length,has=t=>S.tops.includes(t),b=F[S.flav][1],ic=I[S.color],sc=[.8,.92,1][S.size];
+ let s=`<defs><radialGradient id="g"><stop stop-color="#ffd66b"/><stop offset="1" stop-color="#ffd66b" stop-opacity="0"/></radialGradient></defs><ellipse cx="160" cy="150" rx="180" ry="160" fill="url(#g)" opacity="${out?0:Math.min(n/12,1)}"/><g transform="translate(${160-160*sc} ${305-305*sc}) scale(${sc})"><path d="M46 145V265Q160 300 274 265V145Z" fill="${b}"/>`;
+ for(const [y,c,w] of[[198,'#fffbea',13],[220,'#f3b98c',12],[243,'#fffbea',13]])s+=`<path d="M47 ${y}Q160 ${y+24} 273 ${y}" fill="none" stroke="${c}" stroke-width="${w}" opacity=".85"/>`;
+ s+=`<path d="M37 145C35 112 80 98 160 98S285 112 283 145C285 170 262 174 244 170C222 168 218 196 190 192C168 190 165 174 140 178C118 182 108 200 88 188C74 178 70 172 55 172C40 170 37 160 37 145Z" fill="${ic}"/>`;
+ for(const [x,y] of[[62,140],[88,154],[125,160],[176,162],[212,158],[240,146],[258,130]])s+=`<circle cx="${x}" cy="${y}" r="3" fill="#fff"/>`;
+ l.forEach((w,k)=>{const r=k/9|0,m=Math.min(9,n-r*9),x=160+(k%9-(m-1)/2)*(m<4?46:23),y=130+(r%3)*12+(k%2)*4;s+=`<g data-i="${S.wins.indexOf(w)}" style="cursor:pointer"><title>${esc(w.t)}</title><ellipse cx="${x+4}" cy="${y+2}" rx="11" ry="5" fill="#e98b8b" opacity=".7"/>${candle(w,x,y,w===fresh?'new':'')}</g>`});
+ if(has('cherries'))for(const x of[64,256])s+=`<path d="M${x} 130q2-20 14-27" fill="none" stroke="#66813f" stroke-width="3"/><circle cx="${x}" cy="130" r="12" fill="#e0604f"/>`;
+ if(has('sprinkles'))for(let k=0;k<22;k++)s+=`<rect x="${60+(k*53)%195}" y="${190+(k*37)%70}" width="9" height="4" rx="2" fill="${K[k%6]}" transform="rotate(${k*47} ${64+(k*53)%195} ${192+(k*37)%70})"/>`;
+ if(has('ribbons'))s+=`<path d="M160 215c-40-30-42 22 0 0c42-30 40 22 0 0l-16 30m16-30l16 30" fill="none" stroke="#d9606c" stroke-width="5" stroke-linecap="round"/>`;
+ for(let x=40;x<=280;x+=24)s+=`<circle cx="${x}" cy="${260+24*(1-((x-160)/125)**2)}" r="12.5" fill="#b57a62" opacity=".92"/>`;
+ s+='</g>';
+ if(S.topper)s+=`<text x="160" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor" font-family="Gaegu,cursive">${esc(S.topper)}</text>`;
+ return `<svg id="cake" class="${out?'out':''}" viewBox="0 -25 320 345" role="img" aria-label="Cake with ${n} candles">${s}</svg>`
+}
+const card=w=>{const i=S.wins.indexOf(w);return `<div class="box"><b>${ico(nm(w.cat||TINY))} ${esc(w.t)}</b><br><small>${esc(w.date||'')}</small><br><button data-i="${i}">open</button></div>`};
+const Btn=(a,t)=>`<button data-a="${a}">${t}</button>`;
+let tab='Cake',filter='all';
+const LET=['A letter to January 2026 me','Things I’m proud of','Things I learned this year','Things I want to leave behind','A letter to December 2027 me'];
+function stats(){
+ const l=S.wins,top=f=>{const m={};l.forEach(w=>{const k=f(w);if(k)m[k]=(m[k]||0)+1});return Object.keys(m).sort((a,b)=>m[b]-m[a])[0]||'not yet'};
+ return [['candles lit',l.length],['brightest month',top(w=>w.date&&new Date(w.date+'T12:00').toLocaleString('en',{month:'long'}))],['favourite category',top(w=>w.cat&&nm(w.cat))],['new experiences',l.filter(w=>w.cat===CATS[4]).length],['milestones reached',l.filter(w=>w.cat===CATS[7]).length],['days you celebrated yourself',new Set(l.map(w=>w.added).filter(Boolean)).size]].map(([a,b])=>`<div class="box">${a}<h1>${esc(b)}</h1></div>`).join('')
+}
+const V={
+ Cake:()=>`<p>${shown().length?'2026 wasn’t perfect. But it was mine. Tap a candle to read it.':'Your cake is waiting! What are those things you did this year that made you proud?'}</p>${cake()}<div class="row">${Btn('add','+ add a candle')}${Btn('deco','decorate')}${Btn('blow',out?'relight':'blow out')}${Btn('wish','make a wish')}${Btn('love','remind me')}${Btn('pic','save cake picture')}</div>`,
+ Candles:()=>{const l=S.wins.filter(w=>filter==='secret'?w.secret:!w.secret&&(filter==='all'||w.cat===TINY));return `<div class="row">${['all','tiny','secret'].map(f=>`<button data-f="${f}" aria-pressed="${f===filter}">${f==='tiny'?ico('Little wins')+' tiny wins':f}</button>`).join('')}</div>${l.length?'<div class="pins">'+l.map(card).join('')+'</div>':'<p>No candles here yet. Add one from the Cake tab.</p>'}`},
+ Scrapbook:()=>'<div class="pins">'+shown().filter(w=>w.photo).map(w=>`<div class="box" data-i="${S.wins.indexOf(w)}"><img src="${esc(w.photo)}" alt=""><br>${esc(w.t)}</div>`).join('')+'</div>'+(shown().some(w=>w.photo)?'':'<p>Add a photo to a candle and it lands here.</p>'),
+ Numbers:stats,
+ Letters:()=>'<p>Dear future me…</p>'+LET.map((t,k)=>`<div class="box"><label>${t}<textarea rows="4" data-l="${k}">${esc(S.letters[k])}</textarea></label></div>`).join(''),
+ Recap:()=>{const m={};shown().filter(w=>w.date).sort((a,b)=>a.date.localeCompare(b.date)).forEach(w=>m[w.date.slice(0,7)]=w);return `<div class="box">Look at all those candles.<br>Every single one tells a story of a moment you showed up for yourself.<br>What a year it has been.</div>${cake()}<h2>cake of the month</h2>${Object.values(m).map(card).join('')||'<p>No candles yet.</p>'}${S.wishes.length?`<div class="box"><b>wishes for 2027</b><br>${S.wishes.map(esc).join('<br>')}</div>`:''}`}
+};
+function render(){$('nav').innerHTML=Object.keys(V).map(t=>`<button data-tab="${t}" aria-pressed="${t===tab}">${t}</button>`).join('');$('view').innerHTML=V[tab]();document.body.className='b'+({Cake:0,Letters:2,Recap:2}[tab]??1);fresh=null}
+const shrink=file=>new Promise((ok,no)=>{const im=new Image,u=URL.createObjectURL(file);im.onload=()=>{const k=Math.min(1,500/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.7))};im.onerror=no;im.src=u});
+function form(i){
+ const w=S.wins[i]||{t:'',c:S.wins.length%6,cat:TINY,date:new Date().toLocaleDateString('en-CA')};
+ open2(i==null?'your candle':'your win',`<input id="t" maxlength="80" placeholder="title: this year, I…" aria-label="Title" value="${esc(w.t)}"><textarea id="d" rows="2" placeholder="what happened?" aria-label="Description">${esc(w.d)}</textarea><select id="cat" aria-label="Category">${CATS.map(c=>`<option value="${c}" ${c===w.cat?'selected':''}>${nm(c)}</option>`).join('')}</select><input type="hidden" id="date" value="${esc(w.date)}"><div class="cal" id="cal"></div><textarea id="note" rows="2" placeholder="a little note: what did it take?" aria-label="Personal note">${esc(w.note)}</textarea>
+ <div class="row">${K.map((c,k)=>`<button data-c="${k}" aria-label="Candle colour ${k+1}" aria-pressed="false" style="background:${c};width:34px;height:34px;border-width:${k===w.c?6:2}px"></button>`).join('')}</div>
+ <details><summary>draw your own candle</summary><canvas class="pad" width="100" height="200"></canvas><br><button id="clr">clear drawing</button></details>
+ <label>photo (optional)<input type="file" id="ph" accept="image/*"></label><label><input type="checkbox" id="sec" ${w.secret?'checked':''}> keep it secret (off the cake)</label><div class="row"><button id="ok">${i==null?'light it':'save'}</button>${i==null?'':'<button id="del">remove</button>'}</div>`);
+ calendar(w.date);
+ let c=w.c,img=w.img,down=false,drew=false;
+ const cv=$('body').querySelector('canvas'),g=cv.getContext('2d'),at=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*100/r.width,(e.clientY-r.top)*200/r.height]},ink=()=>{g.strokeStyle=K[c%6];g.lineWidth=8;g.lineCap='round'};
+ cv.onpointerdown=e=>{down=true;cv.setPointerCapture(e.pointerId);ink();g.beginPath();g.moveTo(...at(e))};
+ cv.onpointermove=e=>{if(down){g.lineTo(...at(e));g.stroke();drew=true}};
+ cv.onpointerup=cv.onpointercancel=()=>down=false;
+ $('clr').onclick=()=>{g.clearRect(0,0,100,200);drew=false;img=null};
+ $('body').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{c=+b.dataset.c;img=null;$('body').querySelectorAll('[data-c]').forEach(o=>o.style.borderWidth=o===b?'6px':'2px')});
+ $('ok').onclick=async()=>{
+  const t=$('t').value.trim();if(!t){$('t').placeholder='give your win a title ♡';$('t').focus();return}
+  let photo=w.photo;const f=$('ph').files[0];if(f)try{photo=await shrink(f)}catch(e){}
+  const n={...w,t,d:$('d').value,cat:$('cat').value,date:$('date').value,note:$('note').value,secret:$('sec').checked,c,img:drew?cv.toDataURL():img,photo,added:w.added||new Date().toDateString()};
+  const old=S.wins.slice();if(i==null)S.wins.push(n);else S.wins[i]=n;
+  if(!save()){S.wins=old;return}
+  if(i==null){fresh=n;out=false;tab='Cake';open2(pick(MSG),'<p>A little more light, a little more reason to celebrate.</p>');if([10,25,50,100].includes(S.wins.length))party()}else $('dlg').close();
+  render()};
+ if(i!=null)$('del').onclick=e=>{if(!e.target.dataset.sure){e.target.dataset.sure=1;e.target.textContent='tap again to remove';return}S.wins.splice(i,1);save();$('dlg').close();render()};
+}
+function calendar(v){
+ let m=new Date((v||new Date().toLocaleDateString('en-CA'))+'T12:00');m.setDate(1);
+ const draw=()=>{const y=m.getFullYear(),mo=m.getMonth(),pre=`${y}-${String(mo+1).padStart(2,'0')}-`;
+  let h=`<div aria-hidden="true">${['bow','star','gift','cherry','bow'].map(ico).join(' ')}</div><div class="top"><button data-m="-1" aria-label="Previous month">◀</button><h2>${m.toLocaleString('en',{month:'long'})}</h2><button data-m="1" aria-label="Next month">▶</button></div><div>${y}</div><div class="grid">${['SUN','MON','TUE','WED','THU','FRI','SAT'].map(d=>`<b>${d}</b>`).join('')}${'<i></i>'.repeat(m.getDay())}`;
+  for(let d=1,n=new Date(y,mo+1,0).getDate();d<=n;d++){const k=pre+String(d).padStart(2,'0');h+=`<button data-day="${k}" aria-pressed="${k===$('date').value}">${d}</button>`}
+  $('cal').innerHTML=h+'</div>'};
+ $('cal').onclick=e=>{const b=e.target.closest('button');if(!b)return;e.stopPropagation();if(b.dataset.m)m.setMonth(m.getMonth()+ +b.dataset.m);else $('date').value=b.dataset.day;draw()};
+ draw();
+}
+function party(){for(let k=0;k<70;k++){const e=document.createElement('i');e.className='c';e.style.cssText=`left:${Math.random()*100}%;background:${pick(K)};animation-delay:${Math.random()}s`;document.body.append(e);setTimeout(()=>e.remove(),4000)}}
+function deco(){
+ const row=(k,names)=>`<div class="row">${names.map((n,j)=>`<button data-k="${k}" data-v="${j}" aria-pressed="${S[k]===j}">${n}</button>`).join('')}</div>`;
+ open2('decorate',`flavour${row('flav',F.map(f=>f[0]))}frosting${row('color',['pink','butter','mint','sky','lilac','cream'])}size${row('size',['small','medium','big'])}extras<div class="row">${['cherries','sprinkles','ribbons'].map(t=>`<button data-t="${t}" aria-pressed="${S.tops.includes(t)}">${t}</button>`).join('')}</div><input id="top" maxlength="28" aria-label="Cake topper" value="${esc(S.topper)}">`);
+ const go=()=>{save();render();deco()};
+ $('body').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{S[b.dataset.k]=+b.dataset.v;go()});
+ $('body').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=b.dataset.t;S.tops=S.tops.includes(t)?S.tops.filter(x=>x!==t):[...S.tops,t];go()});
+ $('top').oninput=e=>{S.topper=e.target.value;save();render()};
+}
+function picture(){
+ const x=$('cake').cloneNode(true);x.setAttribute('xmlns','http://www.w3.org/2000/svg');x.setAttribute('width',960);x.setAttribute('height',1035);x.style.color='#62202f';
+ const im=new Image;im.onload=()=>{const c=document.createElement('canvas');c.width=960;c.height=1035;const g=c.getContext('2d');g.fillStyle='#f9dadd';g.fillRect(0,0,960,1035);g.drawImage(im,0,0);open2('your cake',`<img alt="Your cake" src="${c.toDataURL()}"><p>Press and hold (or right-click) to save it.</p>`)};
+ im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(x));
+}
+const A={add:()=>form(),deco,pic:picture,
+ blow:()=>{out=!out;render()},
+ wish:()=>{open2('make a wish',`<textarea id="w" rows="3" placeholder="in 2027, I wish…" aria-label="Your wish"></textarea><button id="ws">keep my wish</button>`);$('ws').onclick=()=>{const v=$('w').value.trim();if(!v)return;S.wishes.push(v);if(save()){$('dlg').close();render()}}},
+ love:()=>{const w=pick(shown());open2('worth celebrating',w?`<p>Remember this? <b>${esc(w.t)}</b></p><p>${pick(MSG)}</p>`:'<p>You showed up here to look back on your year. That counts.</p>')}};
+document.onclick=e=>{const t=e.target.closest('[data-tab],[data-a],[data-f],[data-i]');if(!t)return;const d=t.dataset;if(d.tab){tab=d.tab;render()}else if(d.a)A[d.a]();else if(d.f){filter=d.f;render()}else form(+d.i)};
+$('view').oninput=e=>{const k=e.target.dataset.l;if(k!=null){S.letters[k]=e.target.value;save()}};
+$('x').onclick=()=>$('dlg').close();
+render();
+</script></body></html>
